@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Faizan Ali 👋
 
-<!--
-**Faizu786786/Faizu786786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 Software Developer | Full Stack Enthusiast | AI & Data Systems  
 
-Here are some ideas to get you started:
+Passionate about building scalable web applications, intelligent systems, and clean user-centric digital experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🌐 Portfolio  
+🔗 **[Visit My Portfolio](https://faizan-portfolio-azure.vercel.app)**
+
+---
+
+## 💻 Technical Stack
+
+- **Languages:** Java, C++, Python, SQL  
+- **Web Development:** React, JavaScript, HTML, CSS  
+- **Databases:** MongoDB, MySQL  
+- **ML & AI:** TensorFlow, OpenCV, Scikit-learn  
+- **Tools:** Git, GitHub, VS Code  
+
+---
+
+## 📌 Featured Projects
+
+- 🗳 Face Recognition Voting System  
+- 🎙 AI-Based Voice Assistant  
+- 📊 Sorting Visualizer Web App  
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/faizan-ali-ansari-b50701353  
+- GitHub: https://github.com/Faizu786786  
+
+---
+
+⭐ Always open to internships, collaborations, and exciting tech opportunities.
